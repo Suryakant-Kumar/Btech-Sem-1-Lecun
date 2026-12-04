@@ -1,0 +1,13 @@
+f1 = open("notes.txt")
+c = f1.read()
+with open("notes.txt") as f:
+    content = f.read()
+    content1 = f.readlines()
+    print(f.fileno())
+print(type(content))
+print(type(content1))
+print(content)
+print(content1)
+print(type(f1))
+f1.close()
+print(f.closed,f1.closed)

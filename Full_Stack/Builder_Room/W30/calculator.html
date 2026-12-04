@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" onkeyup="handleInput1(event)">
+    <select name="" id="" onchange="select(event)">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+    </select>
+    <input type="text" onkeyup="handleInput2(event)">
+    <button onclick="show()">=</button>
+    <span id="answer">0</span>
+
+    <script src="cal.js"></script>
+</body>
+</html>
